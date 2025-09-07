@@ -1,0 +1,15 @@
+﻿@model FilmSearcher.Models.User
+<div id="updateEmailModal" class="modal">
+    <div class="modal-card">
+        <button class="close-btn" id="closeUpdateEmailModal">&times;</button>
+        <h2>Обновить Email</h2>
+        <form id="updateEmailForm">
+            @Html.AntiForgeryToken()
+            <div class="form-group">
+                <label for="newEmailInput">Новый email</label>
+                <input type="email" id="newEmailInput" name="newEmail" required />
+            </div>
+            <button type="button" id="submitUpdateEmailBtn">Отправить код</button>
+        </form>
+    </div>
+</div>

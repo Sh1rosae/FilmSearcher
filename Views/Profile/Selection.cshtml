@@ -1,0 +1,59 @@
+﻿@model IEnumerable<FilmSearcher.Models.Selection>
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Мои подборки";
+}
+<link rel="stylesheet" href="~/css/selections.css" asp-append-version="true" />
+
+<div class="selection-container">
+    <h2>Мои подборки</h2>
+
+    <div class="create-selection">
+        @Html.AntiForgeryToken()
+        <input type="text" id="newSelectionName" placeholder="Название новой подборки" required />
+        <button id="createSelectionBtn">Создать подборку</button>
+    </div>
+
+    <div id="selectionList">
+        @foreach (var sel in Model)
+        {
+            <div class="selection-item" data-selection-id="@sel.Id">
+                <h3>@sel.Name</h3>
+                @if (sel.SelectionFilms.Any())
+                {
+                    <div class="movies-grid">
+                        @foreach (var sf in sel.SelectionFilms)
+                        {
+                            <a class="movie-card-link"
+                               href="@Url.Action("Details", "Film", new { id = sf.Film.Id })"
+                               style="text-decoration: none;">
+                                <div class="movie-card">
+                                    @if (sf.Film.Image != null)
+                                    {
+                                        var imageBase64 = Convert.ToBase64String(sf.Film.Image);
+                                        var imgSrc = $"data:image/jpeg;base64,{imageBase64}";
+                                        <img src="@imgSrc" alt="@sf.Film.Name" />
+                                    }
+                                    else
+                                    {
+                                        <img src="~/images/images.png" alt="No image available" />
+                                    }
+                                    <p>@sf.Film.Name</p>
+                                </div>
+                            </a>
+                        }
+                    </div>
+                }
+                else
+                {
+                    <p class="empty-selection">Подборка пуста.</p>
+                }
+                <div class="selection-actions">
+                    <button class="delete-selection-btn" data-selection-id="@sel.Id">Удалить подборку</button>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+<script src="~/js/selection.js"></script>

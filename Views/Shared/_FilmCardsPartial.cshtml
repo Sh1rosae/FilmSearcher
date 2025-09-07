@@ -1,0 +1,24 @@
+﻿@model IEnumerable<FilmSearcher.Models.Film>
+@{
+    Layout = null;
+}
+<div class="movies-grid">
+    @foreach (var film in Model)
+    {
+        <a class="movie-card-link" href="@Url.Action("Details", "Film", new { id = film.Id })" style="text-decoration: none;">
+            <div class="movie-card">
+                @if (film.Image != null)
+                {
+                    var imageBase64 = Convert.ToBase64String(film.Image);
+                    var imgSrc = $"data:image/jpeg;base64,{imageBase64}";
+                    <img src="@imgSrc" alt="@film.Name" />
+                }
+                else
+                {
+                    <img src="~/images/images.png" alt="No image available" />
+                }
+               
+            </div>
+        </a>
+    }
+</div>

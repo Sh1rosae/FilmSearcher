@@ -1,0 +1,91 @@
+﻿.catalog {
+    padding: 100px 20px 20px;
+    background: linear-gradient(to bottom, #000000, #34046c);
+}
+
+.catalog-wrapper {
+    display: flex;
+    gap: 20px;
+}
+
+.filters-panel {
+    width: 250px;
+    position: sticky;
+    top: 120px;
+}
+
+.aside-search {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.filters-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 20px;
+    margin-left: 40px;
+}
+
+.filter-icon {
+    fill: #d5a9f5;
+}
+
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #000000, #34046c);
+    text-align: center;
+    padding: 0 20px;
+    padding-top: 10px;
+}
+
+    .hero h1 {
+        font-size: 5rem;
+        margin-bottom: 20px;
+        letter-spacing: 2px;
+        transition: transform 1.5s ease, opacity 1.5s ease;
+    }
+
+        .hero h1.scale-out {
+            transform: scale(1.5);
+            opacity: 0;
+        }
+
+.scroll-down {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+
+    40% {
+        transform: translateY(-10px);
+    }
+
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+header,
+footer {
+    display: none;
+}
+
+main {
+    width: 100%;
+}

@@ -1,0 +1,262 @@
+﻿.film-details {
+    max-width: 1200px;
+    margin: 120px auto 40px auto;
+    padding: 20px;
+    background-color: #1c1c1c;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    color: #e0e0e0;
+}
+
+.film-header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.film-poster {
+    max-width: 300px;
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.film-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+    .film-info h1 {
+        font-size: 2.5rem;
+        margin: 0;
+    }
+
+    .film-info p {
+        font-size: 1.4rem;
+        margin: 5px 0;
+    }
+
+        .film-info p strong {
+            color: #d5a9f5;
+        }
+
+.comment-form {
+    margin-top: 30px;
+    background-color: #2d2d2d;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+    .comment-form h2 {
+        font-size: 2rem;
+        margin-bottom: 15px;
+        color: #d5a9f5;
+    }
+
+    .comment-form textarea {
+        width: 100%;
+        padding: 10px;
+        font-size: 1.4rem;
+        border: 1px solid #3a3a3a;
+        border-radius: 5px;
+        background-color: #2d2d2d;
+        color: #e0e0e0;
+        resize: vertical;
+        min-height: 100px;
+        margin-bottom: 15px;
+    }
+
+    .comment-form button {
+        padding: 12px 20px;
+        font-size: 1.4rem;
+        background: linear-gradient(145deg, #34046c, #2a0357);
+        border: none;
+        border-radius: 5px;
+        color: #ffffff;
+        cursor: pointer;
+        transition: background 0.3s ease;
+    }
+
+        .comment-form button:hover {
+            background: linear-gradient(145deg, #2a0357, #34046c);
+        }
+
+.comments-list {
+    margin-top: 30px;
+}
+
+    .comments-list h2 {
+        font-size: 2rem;
+        margin-bottom: 15px;
+        color: #d5a9f5;
+    }
+
+.comment {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    padding: 8px 10px;
+    background-color: #2d2d2d;
+    border-radius: 8px;
+}
+
+.comment-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.comment-username {
+    font-weight: bold;
+    color: #d5a9f5;
+}
+
+.comment-separator {
+    padding: 0 5px;
+}
+
+.comment-text {
+    flex: 1;
+    font-size: 1.4rem;
+}
+
+.comment-actions a {
+    margin-left: 10px;
+    font-size: 0.9rem;
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.add-to-selection {
+    margin-top: 30px;
+    background-color: #2d2d2d;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+    .add-to-selection h2 {
+        font-size: 2rem;
+        margin-bottom: 15px;
+        color: #d5a9f5;
+    }
+
+    .add-to-selection select {
+        width: 100%;
+        padding: 10px;
+        font-size: 1.4rem;
+        border: 1px solid #3a3a3a;
+        border-radius: 5px;
+        background-color: #2d2d2d;
+        color: #e0e0e0;
+        margin-bottom: 15px;
+    }
+
+    .add-to-selection button {
+        padding: 12px 20px;
+        font-size: 1.4rem;
+        background: linear-gradient(145deg, #34046c, #2a0357);
+        border: none;
+        border-radius: 5px;
+        color: #ffffff;
+        cursor: pointer;
+        transition: background 0.3s ease;
+    }
+
+        .add-to-selection button:hover {
+            background: linear-gradient(145deg, #2a0357, #34046c);
+        }
+
+@media (max-width: 768px) {
+    .film-header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .film-info {
+        text-align: center;
+    }
+
+    .film-poster {
+        max-width: 80%;
+    }
+}
+.edit-delete-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #2d2d2d;
+    border: 1px solid #444;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    color: #e0e0e0;
+}
+
+    .edit-delete-container h2 {
+        font-size: 2.5rem;
+        text-align: center;
+        color: #d5a9f5;
+        margin-bottom: 20px;
+    }
+
+    .edit-delete-container form {
+        margin: 20px 0;
+    }
+
+        .edit-delete-container form textarea {
+            font-size: 1.2rem;
+            padding: 10px;
+            border: 1px solid #3a3a3a;
+            border-radius: 5px;
+            width: 100%;
+            resize: vertical;
+        }
+
+        .edit-delete-container form button,
+        .edit-delete-container form a {
+            font-size: 1.2rem;
+            padding: 10px 15px;
+            margin-top: 10px;
+            color: #ffffff;
+            text-decoration: none;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .edit-delete-container form button {
+            background: linear-gradient(145deg, #34046c, #2a0357);
+        }
+
+            .edit-delete-container form button:hover {
+                background: linear-gradient(145deg, #2a0357, #34046c);
+            }
+
+        .edit-delete-container form a {
+            background-color: #444;
+            border: 1px solid transparent;
+        }
+
+.comment-actions a {
+    font-size: 1.2rem; 
+    color: mediumpurple;
+    text-decoration: none;
+    padding: 4px 8px;
+    margin-left: 10px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+    .comment-actions a:hover {
+        color: #ffffff;
+        background-color: #2a0357;
+        border-color: #2a0357;
+    }
+

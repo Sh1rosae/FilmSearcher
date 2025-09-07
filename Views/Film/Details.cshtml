@@ -1,0 +1,92 @@
+﻿@model FilmSearcher.Models.Film
+@{
+    ViewData["Title"] = Model.Name;
+    // Получаем идентификатор текущего пользователя из claim
+    int currentUserId = 0;
+    var userIdClaim = User.FindFirst(System.Security.Claims.ClaimTypes.NameIdentifier);
+    if (userIdClaim != null)
+    {
+        currentUserId = int.Parse(userIdClaim.Value);
+    }
+}
+<link rel="stylesheet" href="~/css/film.css" asp-append-version="true" />
+
+<div class="film-details">
+    <div class="film-header">
+        @if (Model.Image != null)
+        {
+            var imageBase64 = Convert.ToBase64String(Model.Image);
+            var imgSrc = $"data:image/jpeg;base64,{imageBase64}";
+            <img src="@imgSrc" alt="@Model.Name" class="film-poster" />
+        }
+        else
+        {
+            <img src="~/images/images.png" alt="No image available" class="film-poster" />
+        }
+        <div class="film-info">
+            <h1>@Model.Name</h1>
+            <p><strong>Год выпуска:</strong> @Model.YearOfRelease.ToString("yyyy")</p>
+            <p><strong>Рейтинг:</strong> @Model.OverallRating/10</p>
+            <p>@Model.Description</p>
+        </div>
+    </div>
+
+    <!-- Форма для добавления комментария (если авторизован) -->
+    @if (User.Identity.IsAuthenticated)
+    {
+        <div class="comment-form">
+            <h2>Добавить комментарий</h2>
+            <form asp-action="AddComment" method="post">
+                @Html.AntiForgeryToken()
+                <input type="hidden" name="filmId" value="@Model.Id" />
+                <textarea name="text" placeholder="Ваш комментарий" required></textarea>
+                <button type="submit">Отправить</button>
+            </form>
+        </div>
+    }
+
+    <div class="comments-list">
+       
+        @if(Model.Comments.Count() != 0)
+        {
+            <h2 > Комментарии </h2>
+        }
+        else{
+            <h2>К этому фильму еще не написали комментарии</h2>
+        }
+        @foreach (var comment in Model.Comments.OrderByDescending(c => c.Id))
+            { 
+                <div class="comment">
+                    <img src="/Profile/GetAvatar?uid=@comment.User.Id&dummy=@DateTime.Now.Ticks" alt="@comment.User.Username" class="comment-avatar" />
+                    <span class="comment-username">@comment.User.Username</span>
+                    <span class="comment-separator">:</span>
+                    <span class="comment-text">@comment.Text</span>
+                    @if (User.Identity.IsAuthenticated && comment.UserId == currentUserId)
+                    {
+                        <span class="comment-actions">
+                            <a href="@Url.Action("EditComment", new { id = comment.Id })">Редактировать</a>
+                            <a href="@Url.Action("DeleteComment", new { id = comment.Id })">Удалить</a>
+                        </span>
+                    }
+                </div>
+            }
+    </div>
+
+    @if (ViewBag.Selections != null)
+    {
+        <div class="add-to-selection">
+            <h2>Добавить фильм в подборку</h2>
+            <form asp-action="AddToSelection" method="post">
+                @Html.AntiForgeryToken()
+                <input type="hidden" name="filmId" value="@Model.Id" />
+                <select name="selectionId">
+                    @foreach (var sel in ViewBag.Selections)
+                    {
+                        <option value="@sel.Id">@sel.Name</option>
+                    }
+                </select>
+                <button type="submit">Добавить</button>
+            </form>
+        </div>
+    }
+</div>

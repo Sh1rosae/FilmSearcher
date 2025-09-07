@@ -1,0 +1,102 @@
+﻿@model FilmSearcher.Models.User
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Личный кабинет";
+}
+<link rel="stylesheet" href="~/css/acc.css" asp-append-version="true" />
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="success-message">@TempData["SuccessMessage"]</div>
+}
+@if (TempData["ErrorMessage"] != null)
+{
+    <div class="error-message">@TempData["ErrorMessage"]</div>
+}
+
+@if (Model == null)
+{
+    <div class="error-message">
+        Информация о пользователе недоступна. Пожалуйста, повторите вход в систему или свяжитесь с администрацией.
+    </div>
+}
+else
+{
+    <div class="profile-container">
+        <div class="profile-left">
+            <div class="profile-info">
+                <img src="/Profile/GetAvatar?dummy=@DateTime.Now.Ticks" alt="Avatar" class="avatar" />
+                <p><strong>Имя:</strong> @Model.Username</p>
+                <p><strong>Email:</strong> @Model.Email</p>
+            </div>
+            <div class="profile-extra">
+                <form asp-controller="Profile" asp-action="ChangeName" method="post">
+                    @Html.AntiForgeryToken()
+                    <div class="form-group">
+                        <label for="newNameInput">Сменить имя:</label>
+                        <input type="text" id="newNameInput" name="newName" value="@Model.Username" required />
+                    </div>
+                    <button type="submit">Сохранить имя</button>
+                </form>
+            </div>
+            <form asp-controller="Profile" asp-action="UpdateAvatar" method="post" enctype="multipart/form-data">
+                @Html.AntiForgeryToken()
+                <label for="avatarFile">Обновить аватар:</label>
+                <input type="file" name="avatarFile" id="avatarFile" accept="image/*" required />
+                <button type="submit">Сохранить аватар</button>
+            </form>
+            <div class="profile-settings">
+                <h3 style="text-align: center;">Настройки аккаунта</h3>
+                <div class="settings-buttons">
+                    <button type="button" class="toggle-btn" id="openChangePasswordModalButton">Сменить пароль</button>
+                    <button type="button" class="toggle-btn" id="openChangeEmailModalButton">Сменить email</button>
+                </div>
+            </div>
+            <div class="profile-actions">
+                <form asp-controller="Auth" asp-action="Logout" method="post" onsubmit="return confirm('Вы действительно хотите выйти из аккаунта?');">
+                    @Html.AntiForgeryToken()
+                    <button type="submit" class="logout-button">Выйти</button>
+                </form>
+            </div>
+        </div>
+        <div class="profile-right">
+            <div class="profile-recommendations">
+                <h3>Рекомендуемые фильмы</h3>
+                @if (ViewBag.RecommendedMovies != null)
+                {
+                    <div class="movies-grid">
+                        @foreach (var film in ViewBag.RecommendedMovies)
+                        {
+                            <a class="movie-card-link" href="@Url.Action("Details", "Film", new { id = film.Id })">
+                                <div class="movie-card">
+                                    @if (film.Image != null)
+                                    {
+                                        var base64 = Convert.ToBase64String(film.Image);
+                                        <img src="data:image/jpeg;base64,@base64" alt="@film.Name" />
+                                    }
+                                    else
+                                    {
+                                        <img src="~/images/images.png" alt="@film.Name" />
+                                    }
+                                    <p>@film.Name (@film.YearOfRelease.ToString("yyyy")) - Рейтинг: @film.OverallRating/10</p>
+                                </div>
+                            </a>
+                        }
+                    </div>
+                }
+                else
+                {
+                    <p>Нет доступных рекомендаций.</p>
+                }
+            </div>
+        </div>
+    </div>
+    <partial name="UpdateEmailModal" />
+    <partial name="ConfirmEmailModal" />
+    <partial name="UpdatePasswordModal" />
+    <script src="~/js/toggleSettings.js"></script>
+    <script src="~/js/modals.js"></script>
+    <script src="~/js/emailUpdate.js"></script>
+    <script src="~/js/emailConfirm.js"></script>
+    <script src="~/js/changePassword.js"></script> 
+}

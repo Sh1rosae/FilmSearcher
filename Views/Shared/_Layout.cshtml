@@ -1,0 +1,97 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/common.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/profile.css" asp-append-version="true" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="shortcut icon" href="~/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Poller+One&display=swap" rel="stylesheet">
+
+    <style>
+        .main-menu {
+            position: relative;
+        }
+        .indicator {
+            position: absolute;
+            bottom: 0;
+            height: 4px;
+            background-color: #a87ce7; 
+            transition: left 0.3s ease, width 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">FilmSearcher</div>
+            @{
+                var controller = ViewContext.RouteData.Values["controller"]?.ToString();
+            }
+            <ul class="main-menu">
+                <li>
+                    <a href="/Home" class="@(controller == "Home" ? "active" : "")">
+                        Главная
+                    </a>
+                </li>
+                <li>
+                    <a href="/Catalog" class="@(controller == "Catalog" ? "active" : "")">
+                        Фильмы
+                    </a>
+                </li>
+                <li>
+                    <a href="/About" class="@(controller == "About" ? "active" : "")">
+                        О нас
+                    </a>
+                </li>
+                <div class="indicator"></div>
+            </ul>
+            <div class="auth-section">
+                @if (User.Identity.IsAuthenticated)
+                {
+                    <a href="/Profile/Account" class="profile-link">
+                        <img src="/Profile/GetAvatar" alt="Profile" class="profile-icon" />
+                    </a>
+                }
+                else
+                {
+                    <a href="/Auth/Login" class="btn-signin">Log in</a>
+                }
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2025 FilmSearcher. Все права защищены. &nbsp;|&nbsp;
+            <a href="/help/index.htm">Справочная система</a>
+        </p>
+    </footer>
+
+    <script src="~/js/site.js"></script>
+    <script src="~/js/profileSidebar.js"></script>
+    <partial name="_LoginModal" />
+    <partial name="_RegisterModal" />
+    <partial name="_ProfileSidebar" />
+
+    <script>
+        function moveIndicator() {
+            const activeLink = document.querySelector('.main-menu li a.active');
+            const indicator = document.querySelector('.indicator');
+            if (activeLink && indicator) {
+                indicator.style.left = activeLink.offsetLeft + 'px';
+                indicator.style.width = activeLink.offsetWidth + 'px';
+            }
+        }
+        window.addEventListener('DOMContentLoaded', moveIndicator);
+        window.addEventListener('resize', moveIndicator);
+    </script>
+</body>
+</html>

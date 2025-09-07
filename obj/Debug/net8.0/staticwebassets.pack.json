@@ -1,0 +1,1025 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\FilmSearcher.bundle.scp.css",
+      "PackagePath": "staticwebassets\\FilmSearcher.2ms06u3t7v.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\css\\about.css",
+      "PackagePath": "staticwebassets\\css\\about.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\css\\acc.css",
+      "PackagePath": "staticwebassets\\css\\acc.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\css\\catalog.css",
+      "PackagePath": "staticwebassets\\css\\catalog.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\css\\common.css",
+      "PackagePath": "staticwebassets\\css\\common.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\css\\film.css",
+      "PackagePath": "staticwebassets\\css\\film.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\css\\home.css",
+      "PackagePath": "staticwebassets\\css\\home.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\css\\login.css",
+      "PackagePath": "staticwebassets\\css\\login.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\css\\profile.css",
+      "PackagePath": "staticwebassets\\css\\profile.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\css\\selections.css",
+      "PackagePath": "staticwebassets\\css\\selections.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\avtorizatsiya.htm",
+      "PackagePath": "staticwebassets\\help\\avtorizatsiya.htm"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\css\\all.css",
+      "PackagePath": "staticwebassets\\help\\css\\all.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\css\\printed.css",
+      "PackagePath": "staticwebassets\\help\\css\\printed.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\custom.css",
+      "PackagePath": "staticwebassets\\help\\custom.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0030.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0030.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0031.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0031.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0032.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0032.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0033.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0033.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0034.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0034.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0035.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0035.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0036.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0036.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0037.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0037.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0038.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0038.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0039.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0039.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0041.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0041.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0042.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0042.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0043.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0043.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0044.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0044.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0045.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0045.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0046.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0046.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0049.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0049.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu004c.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu004c.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu004d.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu004d.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu004e.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu004e.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0050.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0050.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0053.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0053.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0054.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0054.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0056.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0056.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0058.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0058.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0410.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0410.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0411.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0411.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0412.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0412.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0413.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0413.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0414.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0414.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0415.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0415.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0416.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0416.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0417.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0417.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0418.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0418.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu041a.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu041a.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu041b.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu041b.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu041c.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu041c.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu041d.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu041d.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu041e.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu041e.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu041f.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu041f.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0420.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0420.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0421.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0421.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0422.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0422.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0423.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0423.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0424.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0424.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0425.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0425.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0426.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0426.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu0427.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu0427.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\0xu042d.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\0xu042d.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\ids.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\ids.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_search\\prefixes.js",
+      "PackagePath": "staticwebassets\\help\\de_search\\prefixes.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\de_style.css",
+      "PackagePath": "staticwebassets\\help\\de_style.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_avtorizatsiya_control_1.png",
+      "PackagePath": "staticwebassets\\help\\drex_avtorizatsiya_control_1.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_avtorizatsiya_control_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_avtorizatsiya_control_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_avtorizatsiya_control_3.png",
+      "PackagePath": "staticwebassets\\help\\drex_avtorizatsiya_control_3.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_avtorizatsiya_control_4.png",
+      "PackagePath": "staticwebassets\\help\\drex_avtorizatsiya_control_4.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_avtorizatsiya_control_5.png",
+      "PackagePath": "staticwebassets\\help\\drex_avtorizatsiya_control_5.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_avtorizatsiya_screen.png",
+      "PackagePath": "staticwebassets\\help\\drex_avtorizatsiya_screen.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_avtorizatsiya_screen_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_avtorizatsiya_screen_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_bullet_1.png",
+      "PackagePath": "staticwebassets\\help\\drex_bullet_1.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_bullet_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_bullet_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_bullet_3.png",
+      "PackagePath": "staticwebassets\\help\\drex_bullet_3.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_bullet_4.png",
+      "PackagePath": "staticwebassets\\help\\drex_bullet_4.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_bullet_5.png",
+      "PackagePath": "staticwebassets\\help\\drex_bullet_5.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_bullet_6.png",
+      "PackagePath": "staticwebassets\\help\\drex_bullet_6.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_bullet_7.png",
+      "PackagePath": "staticwebassets\\help\\drex_bullet_7.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_file_list",
+      "PackagePath": "staticwebassets\\help"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_forma_dvukhfaktornoj_autentifikatsii_email_control_1.png",
+      "PackagePath": "staticwebassets\\help\\drex_forma_dvukhfaktornoj_autentifikatsii_email_control_1.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_forma_dvukhfaktornoj_autentifikatsii_email_control_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_forma_dvukhfaktornoj_autentifikatsii_email_control_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_forma_dvukhfaktornoj_autentifikatsii_email_screen.png",
+      "PackagePath": "staticwebassets\\help\\drex_forma_dvukhfaktornoj_autentifikatsii_email_screen.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_forma_dvukhfaktornoj_autentifikatsii_parolya_screen.png",
+      "PackagePath": "staticwebassets\\help\\drex_forma_dvukhfaktornoj_autentifikatsii_parolya_screen.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_forma_redaktirovaniya_kommentariya_control_1.png",
+      "PackagePath": "staticwebassets\\help\\drex_forma_redaktirovaniya_kommentariya_control_1.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_forma_redaktirovaniya_kommentariya_control_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_forma_redaktirovaniya_kommentariya_control_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_forma_redaktirovaniya_kommentariya_screen.png",
+      "PackagePath": "staticwebassets\\help\\drex_forma_redaktirovaniya_kommentariya_screen.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_forma_udaleniya_kommentariya_control_1.png",
+      "PackagePath": "staticwebassets\\help\\drex_forma_udaleniya_kommentariya_control_1.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_forma_udaleniya_kommentariya_control_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_forma_udaleniya_kommentariya_control_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_forma_udaleniya_kommentariya_screen.png",
+      "PackagePath": "staticwebassets\\help\\drex_forma_udaleniya_kommentariya_screen.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_glavnaya_stranitsa_control_1.png",
+      "PackagePath": "staticwebassets\\help\\drex_glavnaya_stranitsa_control_1.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_glavnaya_stranitsa_screen.png",
+      "PackagePath": "staticwebassets\\help\\drex_glavnaya_stranitsa_screen.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_index_custom.png",
+      "PackagePath": "staticwebassets\\help\\drex_index_custom.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_index_custom_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_index_custom_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_katalog_filmov_control_1.png",
+      "PackagePath": "staticwebassets\\help\\drex_katalog_filmov_control_1.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_katalog_filmov_control_1_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_katalog_filmov_control_1_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_katalog_filmov_control_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_katalog_filmov_control_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_katalog_filmov_control_2_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_katalog_filmov_control_2_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_katalog_filmov_control_3.png",
+      "PackagePath": "staticwebassets\\help\\drex_katalog_filmov_control_3.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_katalog_filmov_control_4.png",
+      "PackagePath": "staticwebassets\\help\\drex_katalog_filmov_control_4.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_katalog_filmov_control_5.png",
+      "PackagePath": "staticwebassets\\help\\drex_katalog_filmov_control_5.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_katalog_filmov_control_6.png",
+      "PackagePath": "staticwebassets\\help\\drex_katalog_filmov_control_6.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_katalog_filmov_screen.png",
+      "PackagePath": "staticwebassets\\help\\drex_katalog_filmov_screen.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_katalog_filmov_screen_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_katalog_filmov_screen_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_katalog_filmov_screen_3.png",
+      "PackagePath": "staticwebassets\\help\\drex_katalog_filmov_screen_3.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_katalog_filmov_screen_4.png",
+      "PackagePath": "staticwebassets\\help\\drex_katalog_filmov_screen_4.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_nastrojki_akkaunta_control_1.png",
+      "PackagePath": "staticwebassets\\help\\drex_nastrojki_akkaunta_control_1.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_nastrojki_akkaunta_control_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_nastrojki_akkaunta_control_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_nastrojki_akkaunta_control_3.png",
+      "PackagePath": "staticwebassets\\help\\drex_nastrojki_akkaunta_control_3.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_nastrojki_akkaunta_control_4.png",
+      "PackagePath": "staticwebassets\\help\\drex_nastrojki_akkaunta_control_4.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_nastrojki_akkaunta_control_5.png",
+      "PackagePath": "staticwebassets\\help\\drex_nastrojki_akkaunta_control_5.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_nastrojki_akkaunta_control_6.png",
+      "PackagePath": "staticwebassets\\help\\drex_nastrojki_akkaunta_control_6.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_nastrojki_akkaunta_screen.png",
+      "PackagePath": "staticwebassets\\help\\drex_nastrojki_akkaunta_screen.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_nastrojki_akkaunta_screen_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_nastrojki_akkaunta_screen_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_o_nas_control_1.png",
+      "PackagePath": "staticwebassets\\help\\drex_o_nas_control_1.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_o_nas_control_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_o_nas_control_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_o_nas_control_3.png",
+      "PackagePath": "staticwebassets\\help\\drex_o_nas_control_3.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_o_nas_screen.png",
+      "PackagePath": "staticwebassets\\help\\drex_o_nas_screen.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_o_nas_screen_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_o_nas_screen_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_podborki_polzovatelya_control_1.png",
+      "PackagePath": "staticwebassets\\help\\drex_podborki_polzovatelya_control_1.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_podborki_polzovatelya_control_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_podborki_polzovatelya_control_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_podborki_polzovatelya_control_3.png",
+      "PackagePath": "staticwebassets\\help\\drex_podborki_polzovatelya_control_3.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_podborki_polzovatelya_control_4.png",
+      "PackagePath": "staticwebassets\\help\\drex_podborki_polzovatelya_control_4.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_podborki_polzovatelya_screen.png",
+      "PackagePath": "staticwebassets\\help\\drex_podborki_polzovatelya_screen.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_podtverzhdenie_pochty_control_1.png",
+      "PackagePath": "staticwebassets\\help\\drex_podtverzhdenie_pochty_control_1.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_podtverzhdenie_pochty_screen.png",
+      "PackagePath": "staticwebassets\\help\\drex_podtverzhdenie_pochty_screen.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_podtverzhdeniya_parolya_control_1.png",
+      "PackagePath": "staticwebassets\\help\\drex_podtverzhdeniya_parolya_control_1.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_podtverzhdeniya_parolya_control_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_podtverzhdeniya_parolya_control_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_podtverzhdeniya_parolya_control_3.png",
+      "PackagePath": "staticwebassets\\help\\drex_podtverzhdeniya_parolya_control_3.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_podtverzhdeniya_parolya_screen.png",
+      "PackagePath": "staticwebassets\\help\\drex_podtverzhdeniya_parolya_screen.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_registratsiya_control_1.png",
+      "PackagePath": "staticwebassets\\help\\drex_registratsiya_control_1.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_registratsiya_control_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_registratsiya_control_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_registratsiya_control_3.png",
+      "PackagePath": "staticwebassets\\help\\drex_registratsiya_control_3.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_registratsiya_screen.png",
+      "PackagePath": "staticwebassets\\help\\drex_registratsiya_screen.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_registratsiya_screen_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_registratsiya_screen_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_stranitsa_filma_control_1.png",
+      "PackagePath": "staticwebassets\\help\\drex_stranitsa_filma_control_1.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_stranitsa_filma_control_2.png",
+      "PackagePath": "staticwebassets\\help\\drex_stranitsa_filma_control_2.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_stranitsa_filma_control_3.png",
+      "PackagePath": "staticwebassets\\help\\drex_stranitsa_filma_control_3.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_stranitsa_filma_control_4.png",
+      "PackagePath": "staticwebassets\\help\\drex_stranitsa_filma_control_4.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_stranitsa_filma_control_5.png",
+      "PackagePath": "staticwebassets\\help\\drex_stranitsa_filma_control_5.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_stranitsa_filma_control_6.png",
+      "PackagePath": "staticwebassets\\help\\drex_stranitsa_filma_control_6.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_stranitsa_filma_control_7.png",
+      "PackagePath": "staticwebassets\\help\\drex_stranitsa_filma_control_7.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\drex_stranitsa_filma_screen.png",
+      "PackagePath": "staticwebassets\\help\\drex_stranitsa_filma_screen.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\forma_dvukhfaktornoj_autentifikatsii_email.htm",
+      "PackagePath": "staticwebassets\\help\\forma_dvukhfaktornoj_autentifikatsii_email.htm"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\forma_dvukhfaktornoj_autentifikatsii_parolya.htm",
+      "PackagePath": "staticwebassets\\help\\forma_dvukhfaktornoj_autentifikatsii_parolya.htm"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\forma_redaktirovaniya_kommentariya.htm",
+      "PackagePath": "staticwebassets\\help\\forma_redaktirovaniya_kommentariya.htm"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\forma_udaleniya_kommentariya.htm",
+      "PackagePath": "staticwebassets\\help\\forma_udaleniya_kommentariya.htm"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\glavnaya_stranitsa.htm",
+      "PackagePath": "staticwebassets\\help\\glavnaya_stranitsa.htm"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\i\\blocks\\interface-icons\\delicious_logo.png",
+      "PackagePath": "staticwebassets\\help\\i\\blocks\\interface-icons\\delicious_logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\i\\blocks\\interface-icons\\digg-button.png",
+      "PackagePath": "staticwebassets\\help\\i\\blocks\\interface-icons\\digg-button.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\i\\blocks\\interface-icons\\interface-icons-sprite.png",
+      "PackagePath": "staticwebassets\\help\\i\\blocks\\interface-icons\\interface-icons-sprite.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\i\\blocks\\search\\loading.gif",
+      "PackagePath": "staticwebassets\\help\\i\\blocks\\search\\loading.gif"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\i\\blocks\\tree\\sprite.png",
+      "PackagePath": "staticwebassets\\help\\i\\blocks\\tree\\sprite.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\i\\null.gif",
+      "PackagePath": "staticwebassets\\help\\i\\null.gif"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\i\\photoswipe\\default-skin.png",
+      "PackagePath": "staticwebassets\\help\\i\\photoswipe\\default-skin.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\i\\photoswipe\\default-skin.svg",
+      "PackagePath": "staticwebassets\\help\\i\\photoswipe\\default-skin.svg"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\i\\photoswipe\\grab.cur",
+      "PackagePath": "staticwebassets\\help\\i\\photoswipe\\grab.cur"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\i\\photoswipe\\grabbing.cur",
+      "PackagePath": "staticwebassets\\help\\i\\photoswipe\\grabbing.cur"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\i\\photoswipe\\preloader.gif",
+      "PackagePath": "staticwebassets\\help\\i\\photoswipe\\preloader.gif"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\i\\photoswipe\\zoom_in.cur",
+      "PackagePath": "staticwebassets\\help\\i\\photoswipe\\zoom_in.cur"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\index.htm",
+      "PackagePath": "staticwebassets\\help\\index.htm"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\js\\all.js",
+      "PackagePath": "staticwebassets\\help\\js\\all.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\js\\all2.js",
+      "PackagePath": "staticwebassets\\help\\js\\all2.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\js\\drexplain.data.index.js",
+      "PackagePath": "staticwebassets\\help\\js\\drexplain.data.index.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\js\\oembed.js",
+      "PackagePath": "staticwebassets\\help\\js\\oembed.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\js\\socialscript.js",
+      "PackagePath": "staticwebassets\\help\\js\\socialscript.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\js\\tooltips.js",
+      "PackagePath": "staticwebassets\\help\\js\\tooltips.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\katalog_filmov.htm",
+      "PackagePath": "staticwebassets\\help\\katalog_filmov.htm"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\nastrojki_akkaunta.htm",
+      "PackagePath": "staticwebassets\\help\\nastrojki_akkaunta.htm"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\o_nas.htm",
+      "PackagePath": "staticwebassets\\help\\o_nas.htm"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\o_veb_prilozhenii.htm",
+      "PackagePath": "staticwebassets\\help\\o_veb_prilozhenii.htm"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\podborki_polzovatelya.htm",
+      "PackagePath": "staticwebassets\\help\\podborki_polzovatelya.htm"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\podtverzhdenie_pochty.htm",
+      "PackagePath": "staticwebassets\\help\\podtverzhdenie_pochty.htm"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\podtverzhdeniya_parolya.htm",
+      "PackagePath": "staticwebassets\\help\\podtverzhdeniya_parolya.htm"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\registratsiya.htm",
+      "PackagePath": "staticwebassets\\help\\registratsiya.htm"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\stranitsa_filma.htm",
+      "PackagePath": "staticwebassets\\help\\stranitsa_filma.htm"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\vnedrenie_veb_prilozheniya.htm",
+      "PackagePath": "staticwebassets\\help\\vnedrenie_veb_prilozheniya.htm"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\webfonts\\fa-solid-900.ttf",
+      "PackagePath": "staticwebassets\\help\\webfonts\\fa-solid-900.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\help\\webfonts\\fa-solid-900.woff2",
+      "PackagePath": "staticwebassets\\help\\webfonts\\fa-solid-900.woff2"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\images\\images.png",
+      "PackagePath": "staticwebassets\\images\\images.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\images\\min.jpg",
+      "PackagePath": "staticwebassets\\images\\min.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\js\\about.js",
+      "PackagePath": "staticwebassets\\js\\about.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\js\\catalogFilters.js",
+      "PackagePath": "staticwebassets\\js\\catalogFilters.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\js\\changePassword.js",
+      "PackagePath": "staticwebassets\\js\\changePassword.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\js\\emailConfirm.js",
+      "PackagePath": "staticwebassets\\js\\emailConfirm.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\js\\emailUpdate.js",
+      "PackagePath": "staticwebassets\\js\\emailUpdate.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\js\\modals.js",
+      "PackagePath": "staticwebassets\\js\\modals.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\js\\profileSidebar.js",
+      "PackagePath": "staticwebassets\\js\\profileSidebar.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\js\\selection.js",
+      "PackagePath": "staticwebassets\\js\\selection.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\js\\toggleSettings.js",
+      "PackagePath": "staticwebassets\\js\\toggleSettings.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\source\\repos\\FilmSearcher\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.FilmSearcher.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.FilmSearcher.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.FilmSearcher.props",
+      "PackagePath": "build\\FilmSearcher.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.FilmSearcher.props",
+      "PackagePath": "buildMultiTargeting\\FilmSearcher.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.FilmSearcher.props",
+      "PackagePath": "buildTransitive\\FilmSearcher.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

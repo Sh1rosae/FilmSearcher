@@ -1,0 +1,16 @@
+﻿@model FilmSearcher.Models.User
+<div id="confirmEmailModal" class="modal">
+    <div class="modal-card">
+        <button class="close-btn" id="closeConfirmEmailModal">&times;</button>
+        <h2>Подтверждение Email</h2>
+        <p>На указанный email отправлен код подтверждения.</p>
+        <form id="confirmEmailForm">
+            @Html.AntiForgeryToken()
+            <div class="form-group">
+                <label for="emailCodeInput">Код подтверждения</label>
+                <input type="text" id="emailCodeInput" name="confirmationCode" required />
+            </div>
+            <button type="button" id="submitConfirmEmailBtn">Подтвердить</button>
+        </form>
+    </div>
+</div>

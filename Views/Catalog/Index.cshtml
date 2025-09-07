@@ -1,0 +1,117 @@
+﻿@model IEnumerable<FilmSearcher.Models.Film>
+@removeTagHelper Microsoft.AspNetCore.Mvc.TagHelpers.OptionTagHelper, Microsoft.AspNetCore.Mvc.TagHelpers
+@{
+    ViewData["Title"] = "Films";
+    var currentKeyword = Context.Request.Query["keyword"].ToString();
+    var currentGenres = Context.Request.Query["genres"].ToString();
+    var currentGenreList = string.IsNullOrEmpty(currentGenres)
+        ? new List<string>()
+        : currentGenres.Split(',').Select(x => x.Trim()).Where(x => !string.IsNullOrEmpty(x)).ToList();
+    var currentReleaseYear = Context.Request.Query["releaseYear"].ToString();
+    var currentMinRating = Context.Request.Query["minRating"].ToString();
+
+    var releaseYearOptions = new List<(string Value, string Text)>
+    {
+        ("", "Все годы"),
+        ("2020-2025", "2020-2025"),
+        ("2010-2019", "2010-2019"),
+        ("2000-2009", "2000-2009"),
+        ("1990-1999", "1990-1999"),
+        ("1980-1989", "1980-1989")
+    };
+
+    var ratingOptions = new List<(string Value, string Text)>
+    {
+        ("", "Любой рейтинг")
+    };
+    for (int i = 1; i <= 10; i++)
+    {
+        var text = i < 10 ? $"★ {i} и выше" : $"★ {i}";
+        ratingOptions.Add((i.ToString(), text));
+    }
+}
+
+<link rel="stylesheet" href="~/css/catalog.css" asp-append-version="true" />
+
+<section class="catalog">
+    <div class="catalog-wrapper">
+        <aside class="filters-panel">
+            <form id="filtersForm" method="get" action="/Catalog">
+                <div class="search-form">
+                    <button type="submit">
+                        <svg width="17" height="16" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="search">
+                            <path d="M7.667 12.667A5.333 5.333 0 107.667 2a5.333 5.333 0 000 10.667zM14.334 14l-2.9-2.9" stroke="currentColor" stroke-width="1.333" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    <input class="search-input" name="keyword" type="text" placeholder="Search.." value="@currentKeyword" required>
+                </div>
+                <h2 class="filters-title">
+                    <svg class="filter-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M3 4a1 1 0 011-1h12a1 1 0 010 2H4a1 1 0 01-1-1zm2 7a1 1 0 011-1h8a1 1 0 110 2H6a1 1 0 01-1-1zm3 5a1 1 0 011-1h2a1 1 0 110 2h-2a1 1 0 01-1-1z" />
+                    </svg>
+                    Фильтры
+                </h2>
+                <input type="hidden" name="genres" id="genresHidden" value="@currentGenres" />
+                <div class="filter-bar">
+                    <button type="button" class='genre-btn @(currentGenreList.Count == 0 ? "active" : "")' data-value=''>Все категории</button>
+                    <button type="button" class='genre-btn @(currentGenreList.Contains("Комедия") ? "active" : "")' data-value='Комедия'>Комедия</button>
+                    <button type="button" class='genre-btn @(currentGenreList.Contains("Боевик") ? "active" : "")' data-value='Боевик'>Боевик</button>
+                    <button type="button" class='genre-btn @(currentGenreList.Contains("Фэнтези") ? "active" : "")' data-value='Фэнтези'>Фэнтези</button>
+                    <button type="button" class='genre-btn @(currentGenreList.Contains("Научная фантастика") ? "active" : "")' data-value='Научная фантастика'>Научная фантастика</button>
+                    <button type="button" class='genre-btn @(currentGenreList.Contains("Приключение") ? "active" : "")' data-value='Приключение'>Приключение</button>
+                    <button type="button" class='genre-btn @(currentGenreList.Contains("Триллер") ? "active" : "")' data-value='Триллер'>Триллер</button>
+                    <button type="button" class='genre-btn @(currentGenreList.Contains("Криминал") ? "active" : "")' data-value='Криминал'>Криминал</button>
+                </div>
+                <div class="filters-container">
+                    <div class="custom-filters-row">
+                        <div class="filter-group">
+                            <label for="release-year" class="filter-label">Год выпуска</label>
+                            <select id="release-year" name="releaseYear" class="custom-filters">
+                                @foreach (var option in releaseYearOptions)
+                                {
+                                    if (option.Value == currentReleaseYear)
+                                    {
+                                        <text>
+                                        <option value="@option.Value" selected="selected">@option.Text</option>
+                                        </text>
+                                    }
+                                    else
+                                    {
+                                        <text>
+                                        <option value="@option.Value">@option.Text</option>
+                                        </text>
+                                    }
+                                }
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="rating" class="filter-label">Рейтинг</label>
+                            <select id="rating" name="minRating" class="custom-filters">
+                                @foreach (var option in ratingOptions)
+                                {
+                                    if (option.Value == currentMinRating)
+                                    {
+                                        <text>
+                                        <option value="@option.Value" selected="selected">@option.Text</option>
+                                        </text>
+                                    }
+                                    else
+                                    {
+                                        <text>
+                                        <option value="@option.Value">@option.Text</option>
+                                        </text>
+                                    }
+                                }
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </aside>
+        <div id="filmGrid">
+            <partial name="_FilmCardsPartial" />
+        </div>
+    </div>
+</section>
+
+<script src="~/js/catalogFilters.js" asp-append-version="true"></script>

@@ -1,0 +1,13 @@
+﻿@model FilmSearcher.Models.Comment
+<link rel="stylesheet" href="~/css/film.css" asp-append-version="true" />
+<div class="edit-delete-container">
+    <h2>Редактировать комментарий</h2>
+    <form asp-action="EditComment" method="post">
+        @Html.AntiForgeryToken()
+        <input type="hidden" name="id" value="@Model.Id" />
+        <div>
+            <textarea name="text" rows="5">@Model.Text</textarea>
+        </div>
+        <button type="submit">Сохранить изменения</button>
+    </form>
+</div>
